@@ -18,7 +18,7 @@ targets:
     entitlements:
       path: App/GHSSchedule.entitlements
       properties:
-        com.apple.security.application-groups: [${TEAM_ID}.${BUNDLE_PREFIX}.ghsschedule]
+        com.apple.security.application-groups: ["${TEAM_ID}.${BUNDLE_PREFIX}.ghsschedule"]
     info:
       path: App/Info.plist
       properties:
@@ -42,7 +42,7 @@ targets:
       path: Widget/GHSWidget.entitlements
       properties:
         com.apple.security.app-sandbox: true
-        com.apple.security.application-groups: [${TEAM_ID}.${BUNDLE_PREFIX}.ghsschedule]
+        com.apple.security.application-groups: ["${TEAM_ID}.${BUNDLE_PREFIX}.ghsschedule"]
     info:
       path: Widget/Info.plist
       properties:
